@@ -1,4 +1,4 @@
-## O_EEEEEE 😑
+## O_HAHAYO 😑
 
 <div>
   <img src="https://github-readme-stats.vercel.app/api?username=y2ony" />
